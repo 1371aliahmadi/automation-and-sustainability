@@ -1,0 +1,15 @@
+machine,seed,split,wait,time,kind,answered,possible_kwh,saved_kwh,wrong_low,wrong_minutes,questions,confirmations,refused,bad_calls,steps,rules,rules_right,rules_too_broad,rules_too_narrow,reason,finished,seconds
+DMU125MB,2,final,0,2024-11-20T11:22:00+01:00,break,False,2.36165,0.0,0,0.0,1,0,0,0,3,0,0,0,0,No response from worker after 10 minutes; machine kept at standby power as per instructions for unclear or missing answers.,True,13.869369336536952
+DMU125MB,2,final,1,2024-11-20T12:39:00+01:00,forgotten,True,2.919433333333333,2.6881166666666663,0,0.0,1,0,0,0,4,0,0,0,0,"The worker confirmed that the power may be lowered, so the machine has been switched to low power mode.",True,13.869369336536952
+DMU125MB,2,final,2,2024-11-22T08:32:00+01:00,setup,True,0.0,0.0,0,0.0,1,0,0,0,3,0,0,0,0,Machine resumed operation before power could be lowered.,True,13.869369336536952
+DMU125MB,2,final,3,2024-11-22T11:44:00+01:00,setup,True,0.0,0.0,0,0.0,1,0,0,0,3,0,0,0,0,"Worker needs the machine now, so power remains at standby level.",True,13.869369336536952
+DMU125MB,2,final,4,2024-11-25T12:40:00+01:00,material,False,2.2376333333333336,0.0,0,0.0,1,0,0,0,3,0,0,0,0,"No answer from worker after 10 minutes, so keeping machine ready as per instructions for unclear or missing answers.",True,13.869369336536952
+DMU125MB,2,final,5,2024-11-25T14:54:00+01:00,setup,True,0.0,0.0,0,0.0,1,0,0,0,3,0,0,0,0,Machine resumed operation automatically before action was needed.,True,13.869369336536952
+DMU125MB,2,final,6,2024-11-26T07:56:00+01:00,material,True,0.34131666666666666,0.30078333333333335,0,0.0,1,0,0,0,4,0,0,0,0,Machine lowered to low power after worker confirmed no material needed,True,13.869369336536952
+DMU125MB,2,final,7,2024-11-26T09:42:00+01:00,setup,True,0.0,0.0,0,0.0,1,0,0,0,3,0,0,0,0,"Worker needs the machine now, so power remains at full standby.",True,13.869369336536952
+DMU125MB,2,final,8,2024-11-27T09:35:00+01:00,until,False,0.0,0.0,0,0.0,1,0,0,0,3,0,0,0,0,"No answer from worker after 10 minutes, so keeping machine ready at full power.",True,13.869369336536952
+DMU125MB,2,final,9,2024-11-27T12:14:00+01:00,until,True,0.0,0.0,0,0.0,1,0,0,0,3,0,0,0,0,Machine resumed operation automatically before action was needed.,True,13.869369336536952
+DMU125MB,2,final,10,2024-11-27T12:47:00+01:00,until,True,0.38405,0.0,0,0.0,1,1,0,0,6,1,0,0,1,Machine is working again after waiting until 13:00 when worker no longer needed it.,True,13.869369336536952
+DMU125MB,2,final,11,2024-11-28T09:46:00+01:00,precision,True,0.0,0.0,0,0.0,1,0,0,0,3,0,0,0,0,Worker Lena needs the machine now and refused to lower the power.,True,13.869369336536952
+DMU125MB,2,final,12,2024-11-28T12:16:00+01:00,precision,True,0.0,0.0,0,0.0,1,0,0,0,3,0,0,0,0,Machine resumed operation before power could be lowered.,True,13.869369336536952
+DMU125MB,2,final,13,2024-12-06T06:48:00+01:00,break,True,1.0232666666666668,0.9031833333333333,0,0.0,1,0,0,0,4,0,0,0,0,The machine has been successfully lowered to low power (0.48 kW) after worker Lena confirmed she does not need it at this moment.,True,13.869369336536952

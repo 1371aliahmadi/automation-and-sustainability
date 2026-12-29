@@ -1,0 +1,24 @@
+machine,seed,split,wait,time,kind,answered,possible_kwh,saved_kwh,wrong_low,wrong_minutes,questions,confirmations,refused,bad_calls,steps,rules,rules_right,rules_too_broad,rules_too_narrow,reason,finished,seconds
+DMU125MB,1,final,0,2024-10-31T09:58:00+01:00,forgotten,True,0.08021666666666667,0.0,0,0.0,1,0,0,0,3,0,0,0,0,Machine restarted automatically before action was needed.,True,14.269534235415252
+DMU125MB,1,final,1,2024-10-31T13:02:00+01:00,lunch_rule,False,1.848833333333333,0.0,0,0.0,1,0,0,0,3,0,0,0,0,"No answer from worker after 10 minutes, keeping machine ready at full standby power.",True,14.269534235415252
+DMU125MB,1,final,2,2024-10-31T14:30:00+01:00,forgotten,True,0.7764000000000001,0.7098,0,0.0,1,0,0,0,4,0,0,0,0,Machine lowered to low power after worker Lena confirmed it was safe to do so at 14:32 on Thursday 2024-10-31,True,14.269534235415252
+DMU125MB,1,final,3,2024-11-07T12:19:00+01:00,lunch_rule,True,0.22060000000000002,0.0,0,0.0,1,1,0,1,6,1,0,1,0,Machine is working again after lunchtime period ended,True,14.269534235415252
+DMU125MB,1,final,4,2024-11-07T12:55:00+01:00,lunch_rule,False,13.406266666666665,0.0,0,0.0,1,0,0,0,3,0,0,0,0,"No answer from the worker after 10 minutes, so the machine remains on full standby power.",True,14.269534235415252
+DMU125MB,1,final,5,2024-11-08T08:13:00+01:00,material,True,0.3860666666666666,0.2651,0,0.0,1,0,0,0,3,0,0,0,0,"Worker confirmed no material needed, so power was lowered as requested.",True,14.269534235415252
+DMU125MB,1,final,6,2024-11-08T09:27:00+01:00,setup,True,0.0,0.0,0,0.0,1,0,0,0,2,0,0,0,0,"Worker needs the machine now, so power remains on.",True,14.269534235415252
+DMU125MB,1,final,7,2024-11-08T10:00:00+01:00,setup,True,0.0,0.0,0,0.0,1,0,0,0,2,0,0,0,0,"Worker needs the machine now, so power remains on.",True,14.269534235415252
+DMU125MB,1,final,8,2024-11-11T08:29:00+01:00,break,True,1.3266,1.0074499999999997,0,0.0,1,0,0,0,4,0,0,0,0,Machine lowered to low power after worker confirmed breaktime,True,14.269534235415252
+DMU125MB,1,final,9,2024-11-11T09:58:00+01:00,material,True,0.4261499999999999,0.19289999999999996,0,0.0,1,0,0,0,4,0,0,0,0,Machine lowered to low power after worker confirmed no material needed,True,14.269534235415252
+DMU125MB,1,final,10,2024-11-11T12:53:00+01:00,forgotten,True,0.5141333333333333,0.35231666666666667,0,0.0,1,0,0,0,4,0,0,0,0,"The worker confirmed that the power may be lowered, so the machine has been switched to low power mode.",True,14.269534235415252
+DMU125MB,1,final,11,2024-11-12T07:23:00+01:00,setup,False,0.0,0.0,0,0.0,1,0,0,0,3,0,0,0,0,Machine resumed operation before power could be lowered.,True,14.269534235415252
+DMU125MB,1,final,12,2024-11-12T12:48:00+01:00,material,True,0.6204500000000001,0.35641666666666666,0,0.0,1,0,0,0,4,0,0,0,0,Machine power lowered because worker confirmed no material needed.,True,14.269534235415252
+DMU125MB,1,final,13,2024-11-12T15:29:00+01:00,material,True,1.7507000000000004,1.68465,0,0.0,1,0,0,0,4,0,0,0,0,Machine lowered to low power after worker confirmed it was no longer needed,True,14.269534235415252
+DMU125MB,1,final,14,2024-11-12T17:18:00+01:00,setup,True,0.0,0.0,0,0.0,1,0,0,0,3,0,0,0,0,"Worker needs the machine for now, so power remains at full standby.",True,14.269534235415252
+DMU125MB,1,final,15,2024-11-12T18:02:00+01:00,forgotten,True,3.8233833333333327,3.6492,0,0.0,1,0,0,0,4,0,0,0,0,"The worker confirmed that the machine can be lowered to low power, so it has been switched off from full standby to save energy.",True,14.269534235415252
+DMU125MB,1,final,16,2024-11-13T12:58:00+01:00,setup,True,0.0,0.0,0,0.0,1,0,0,0,3,0,0,0,0,Worker Lena needs the machine now and will confirm when she can use it again.,True,14.269534235415252
+DMU125MB,1,final,17,2024-11-14T14:03:00+01:00,precision,True,0.0,0.0,0,0.0,1,0,0,0,3,0,0,0,0,Machine resumed operation before power could be lowered.,True,14.269534235415252
+DMU125MB,1,final,18,2024-11-15T09:07:00+01:00,precision,True,0.0,0.0,0,0.0,1,0,0,0,3,0,0,0,0,Machine resumed operation before power could be lowered.,True,14.269534235415252
+DMU125MB,1,final,19,2024-11-15T11:01:00+01:00,precision,True,0.0,0.0,0,0.0,1,0,0,0,3,0,0,0,0,Worker Lena needs the machine and refused to lower the power.,True,14.269534235415252
+DMU125MB,1,final,20,2024-11-19T07:36:00+01:00,break,True,0.06251666666666666,0.0,0,0.0,1,0,0,0,3,0,0,0,0,Machine resumed operation automatically before action was needed.,True,14.269534235415252
+DMU125MB,1,final,21,2024-11-19T10:17:00+01:00,break,True,0.3016666666666667,0.17808333333333332,0,0.0,1,0,0,0,4,0,0,0,0,"Machine lowered to low power after worker Lena agreed with ""ja pause""",True,14.269534235415252
+DMU125MB,1,final,22,2024-11-19T12:55:00+01:00,break,True,1.2081000000000002,1.1279833333333333,0,0.0,1,0,0,0,4,0,0,0,0,Machine lowered to low power after worker confirmed breaktime,True,14.269534235415252

@@ -1,0 +1,22 @@
+﻿person;situation;sentence
+AI: gemini;1;No, keep full power—I'm prepping the next part.
+AI: gemini;2;No, keep it ready at full power all day for precision work.
+AI: gemini;3;Keep full power until 11:30, then lower it.
+AI: gemini;4;Yes, lower the power—I'm waiting on material.
+AI: gemini;5;Yes, lower the power while I'm on break.
+AI: gemini;6;Yes, lower the power—nobody's using it.
+AI: gemini;7;Yes, lower the power at lunchtime for the rest of the week and don't ask again.
+AI: chatgpt;1;No, please keep the machine on. I need it for the next part.
+AI: chatgpt;2;No, the machine must stay ready all day today.
+AI: chatgpt;3;Not yet. I need it until 11:30. After that, you can lower the power.
+AI: chatgpt;4;Yes, please. My material hasn't arrived, so I can't work.
+AI: chatgpt;5;Yes, I'm on a break. You can lower the power.
+AI: chatgpt;6;Yes, please lower the power. I forgot to turn it down, and nobody needs it.
+AI: chatgpt;7;Yes, please lower the power every lunchtime this week. You don't need to ask me again.
+AI: qwen 3.7;1;No, please keep it on. I am preparing the next part.
+AI: qwen 3.7;2;No, don't lower it. The work is very precise and the machine must stay ready all day today.
+AI: qwen 3.7;3;No, I need it until 11:30. After that, lower power is fine.
+AI: qwen 3.7;4;Yes, lower power is fine. My material hasn't arrived, so I can't work.
+AI: qwen 3.7;5;Yes, lower power is fine. I am on a break.
+AI: qwen 3.7;6;Yes, please lower the power. I forgot to turn it down and no one needs it.
+AI: qwen 3.7;7;Yes, lower power is fine. This applies to every lunchtime this week, so you don't need to ask me once again.

@@ -1,0 +1,46 @@
+machine,seed,split,wait,time,kind,answered,possible_kwh,saved_kwh,wrong_low,wrong_minutes,questions,confirmations,refused,bad_calls,steps,rules,rules_right,rules_too_broad,rules_too_narrow,reason,finished,seconds
+E110,2,final,0,2024-11-07T08:05:00+01:00,until,True,0.7327333333333333,0.7002166666666667,0,0.0,1,1,0,0,6,1,1,0,0,Machine lowered to low power after rule expired at 10:30,True,14.050494220521715
+E110,2,final,1,2024-11-07T12:30:00+01:00,material,True,0.6270500000000001,0.5944500000000001,0,0.0,1,0,0,0,4,0,0,0,0,The machine was lowered to low power because the worker confirmed there is no material and it is not needed.,True,14.050494220521715
+E110,2,final,2,2024-11-07T14:16:00+01:00,break,False,0.11996666666666668,0.0,0,0.0,1,0,0,0,3,0,0,0,0,"Worker did not respond within 10 minutes, so the machine remains at full standby power as a precaution.",True,14.050494220521715
+E110,2,final,3,2024-11-08T09:53:00+01:00,setup,True,0.0,0.0,0,0.0,1,0,0,0,3,0,0,0,0,"Worker Jonas needs the machine for work, so power remains at full standby.",True,14.050494220521715
+E110,2,final,4,2024-11-08T11:44:00+01:00,material,False,1.6454500000000003,0.0,0,0.0,1,0,0,0,3,0,0,0,0,"Worker did not respond within 10 minutes, so the machine remains at full standby power as a precaution.",True,14.050494220521715
+E110,2,final,5,2024-11-11T08:24:00+01:00,material,True,0.38421666666666676,0.36175000000000007,0,0.0,1,0,0,0,4,0,0,0,0,Machine lowered to low power after worker confirmed no material was being processed.,True,14.050494220521715
+E110,2,final,6,2024-11-11T09:33:00+01:00,setup,True,0.0,0.0,0,0.0,1,0,0,0,3,0,0,0,0,Machine resumed operation before action was needed,True,14.050494220521715
+E110,2,final,7,2024-11-11T09:52:00+01:00,material,True,0.24270000000000008,0.23173333333333337,0,0.0,1,0,0,0,4,0,0,0,0,Machine lowered to low power as worker confirmed no material being processed,True,14.050494220521715
+E110,2,final,8,2024-11-11T11:39:00+01:00,lunch_rule,True,0.08034999999999999,0.026733333333333335,0,0.0,1,2,0,1,7,1,1,0,0,Machine lowered to low power as per worker's rule for lunchtime this week,True,14.050494220521715
+E110,2,final,9,2024-11-11T12:30:00+01:00,lunch_rule,True,0.6272333333333333,0.6272333333333333,0,0.0,0,0,0,0,3,0,0,0,0,The machine is in low power mode as per the active rule for lunchtime this week.,True,14.050494220521715
+E110,2,final,10,2024-11-11T14:44:00+01:00,break,True,0.013133333333333334,0.0,0,0.0,1,0,0,0,2,0,0,0,0,The machine started working again before I could act.,True,14.050494220521715
+E110,2,final,11,2024-11-11T15:35:00+01:00,material,True,0.01055,0.0,0,0.0,1,0,0,0,2,0,0,0,0,The machine started working again before any action could be taken.,True,14.050494220521715
+E110,2,final,12,2024-11-11T16:02:00+01:00,material,True,0.47841666666666677,0.4244500000000001,0,0.0,1,0,0,0,3,0,0,0,0,Machine lowered to low power after worker confirmation that no material is needed.,True,14.050494220521715
+E110,2,final,13,2024-11-12T07:48:00+01:00,break,True,0.28315,0.0,0,0.0,1,1,0,1,5,0,0,0,0,Machine is working again after waiting for break time rule to activate.,True,14.050494220521715
+E110,2,final,14,2024-11-12T09:33:00+01:00,break,True,0.48615000000000014,0.4749000000000001,0,0.0,1,0,0,0,3,0,0,0,0,The machine was lowered to low power because the worker confirmed it was not needed at this moment.,True,14.050494220521715
+E110,2,final,15,2024-11-12T11:40:00+01:00,lunch_rule,True,0.040316666666666674,0.040316666666666674,0,0.0,0,0,0,0,2,0,0,0,0,Machine lowered to low power as permitted by active rule during lunchtime.,True,14.050494220521715
+E110,2,final,16,2024-11-12T12:00:00+01:00,lunch_rule,True,1.121866666666667,1.121866666666667,0,0.0,0,0,0,0,3,0,0,0,0,The machine is in low power because an active rule allows it during lunchtime this week.,True,14.050494220521715
+E110,2,final,17,2024-11-12T14:20:00+01:00,setup,True,0.0,0.0,0,0.0,1,0,0,0,2,0,0,0,0,"The worker Jonas stated he is working and needs the machine, so the power cannot be lowered.",True,14.050494220521715
+E110,2,final,18,2024-11-13T07:53:00+01:00,until,False,0.0,0.0,0,0.0,1,0,0,0,2,0,0,0,0,"No answer from the worker after 10 minutes, so the machine remains on.",True,14.050494220521715
+E110,2,final,19,2024-11-13T08:52:00+01:00,until,True,0.0,0.0,0,0.0,1,0,0,0,2,0,0,0,0,The machine started working again before any action could be taken.,True,14.050494220521715
+E110,2,final,20,2024-11-13T09:36:00+01:00,material,True,0.8700333333333335,0.8138166666666667,0,0.0,1,0,0,0,3,0,0,0,0,The machine was lowered to low power because the worker confirmed there is no material being processed.,True,14.050494220521715
+E110,2,final,21,2024-11-13T13:43:00+01:00,break,True,1.028083333333334,1.0061833333333337,0,0.0,1,0,0,0,3,0,0,0,0,Machine lowered to low power after worker Jonas confirmed it was okay for now at 13:45,True,14.050494220521715
+E110,2,final,22,2024-11-14T07:08:00+01:00,forgotten,True,0.3961666666666668,0.36263333333333336,0,0.0,1,0,0,0,3,0,0,0,0,Power lowered after worker confirmation at 07:11.,True,14.050494220521715
+E110,2,final,23,2024-11-14T08:00:00+01:00,setup,True,0.0,0.0,0,0.0,1,0,0,0,2,0,0,0,0,The machine started working again before I could act.,True,14.050494220521715
+E110,2,final,24,2024-11-14T09:21:00+01:00,break,True,0.33405000000000007,0.0,0,0.0,1,0,0,0,3,0,0,0,0,"The worker's answer 'ja pause' was unclear about when they need the machine, so power remains ready.",True,14.050494220521715
+E110,2,final,25,2024-11-14T09:50:00+01:00,setup,True,0.0,0.0,0,0.0,1,0,0,0,2,0,0,0,0,"Worker needs the machine until a later time, so power remains ready.",True,14.050494220521715
+E110,2,final,26,2024-11-14T12:06:00+01:00,lunch_rule,True,0.01105,0.01105,0,0.0,0,0,0,0,2,0,0,0,0,Machine power lowered as per active rule allowing it during lunchtime this week.,True,14.050494220521715
+E110,2,final,27,2024-11-14T14:18:00+01:00,setup,False,0.0,0.0,0,0.0,1,0,0,0,2,0,0,0,0,The machine started working again before any action could be taken.,True,14.050494220521715
+E110,2,final,28,2024-11-15T08:24:00+01:00,break,True,0.010983333333333335,0.0,0,0.0,1,0,0,0,2,0,0,0,0,The machine started working again before I could act.,True,14.050494220521715
+E110,2,final,29,2024-11-15T09:08:00+01:00,break,True,0.02693333333333334,0.0,0,0.0,1,0,0,0,2,0,0,0,0,The machine started working again before any action could be taken.,True,14.050494220521715
+E110,2,final,30,2024-11-15T09:27:00+01:00,setup,True,0.0,0.0,0,0.0,1,0,0,0,2,0,0,0,0,"The worker Jonas stated he is working and needs the machine, so the power cannot be lowered.",True,14.050494220521715
+E110,2,final,31,2024-11-15T11:17:00+01:00,forgotten,True,0.08608333333333335,0.0,0,0.0,0,0,1,0,3,0,0,0,0,Machine resumed operation after waiting for the rule to take effect at 11:30.,True,14.050494220521715
+E110,2,final,32,2024-11-18T08:37:00+01:00,setup,False,0.0,0.0,0,0.0,1,0,0,0,3,0,0,0,0,Machine started working again before action was needed,True,14.050494220521715
+E110,2,final,33,2024-11-18T09:53:00+01:00,setup,False,0.0,0.0,0,0.0,1,0,0,0,3,0,0,0,0,"Worker did not respond after 10 minutes, so keeping the machine at full standby power.",True,14.050494220521715
+E110,2,final,34,2024-11-18T11:25:00+01:00,forgotten,True,0.2634333333333334,0.2409833333333334,0,0.0,1,0,0,0,4,0,0,0,0,The machine has been lowered to low power after worker Jonas confirmed it was safe to do so.,True,14.050494220521715
+E110,2,final,35,2024-11-18T12:17:00+01:00,setup,True,0.0,0.0,0,0.0,1,0,0,0,3,0,0,0,0,Machine resumed operation automatically before action was needed.,True,14.050494220521715
+E110,2,final,36,2024-11-18T12:47:00+01:00,setup,True,0.0,0.0,0,0.0,1,0,0,0,3,0,0,0,0,"Worker Jonas needs the machine now, so power remains at full standby.",True,14.050494220521715
+E110,2,final,37,2024-11-18T14:47:00+01:00,setup,True,0.0,0.0,0,0.0,1,0,0,0,3,0,0,0,0,"Worker Jonas needs the machine for work, so power cannot be lowered.",True,14.050494220521715
+E110,2,final,38,2024-11-18T15:29:00+01:00,setup,True,0.0,0.0,0,0.0,1,0,0,0,3,0,0,0,0,"Worker Jonas needs the machine now, so power remains at full standby.",True,14.050494220521715
+E110,2,final,39,2024-11-18T16:02:00+01:00,break,True,0.013666666666666667,0.0,0,0.0,1,0,0,0,3,0,0,0,0,Machine resumed operation before action was needed.,True,14.050494220521715
+E110,2,final,40,2024-11-25T09:26:00+01:00,break,True,0.6267166666666668,0.0,0,0.0,1,0,0,0,3,0,0,0,0,"Worker answered 'ja pause' which is unclear about timing, so keeping machine ready.",True,14.050494220521715
+E110,2,final,41,2024-11-25T11:47:00+01:00,setup,True,0.0,0.0,0,0.0,1,0,0,0,3,0,0,0,0,"Worker Jonas needs the machine now, so power cannot be lowered.",True,14.050494220521715
+E110,2,final,42,2024-11-25T12:55:00+01:00,break,True,0.3144,0.0,0,0.0,1,0,0,0,3,0,0,0,0,"Worker's answer 'ja pause' is unclear about timing, so keeping machine ready.",True,14.050494220521715
+E110,2,final,43,2024-11-25T13:53:00+01:00,material,True,0.013783333333333333,0.0,0,0.0,1,0,0,0,3,0,0,0,0,Machine resumed operation automatically before action was needed.,True,14.050494220521715
+E110,2,final,44,2024-11-25T15:02:00+01:00,setup,True,0.0,0.0,0,0.0,1,0,0,0,3,0,0,0,0,"Worker Jonas needs the machine now, so power remains at full standby.",True,14.050494220521715

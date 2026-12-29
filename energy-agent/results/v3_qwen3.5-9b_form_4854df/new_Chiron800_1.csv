@@ -1,0 +1,49 @@
+machine,seed,split,wait,time,kind,answered,possible_kwh,saved_kwh,wrong_low,wrong_minutes,questions,confirmations,refused,bad_calls,steps,rules,rules_right,rules_too_broad,rules_too_narrow,reason,finished,seconds
+Chiron800,1,new,0,2024-01-22T08:02:00+01:00,precision,True,0.0,0.0,0,0.0,1,0,0,0,1,0,0,0,0,Qwen filled in the form,True,2.259611522157987
+Chiron800,1,new,1,2024-01-22T09:24:00+01:00,precision,True,0.0,0.0,0,0.0,1,0,0,0,0,0,0,0,0,plain no,True,2.259611522157987
+Chiron800,1,new,2,2024-01-22T10:28:00+01:00,precision,True,0.0,0.0,0,0.0,1,0,0,0,0,0,0,0,0,plain no,True,2.259611522157987
+Chiron800,1,new,3,2024-01-22T12:28:00+01:00,precision,False,0.0,0.0,0,0.0,1,0,0,0,0,0,0,0,0,no answer in time,True,2.259611522157987
+Chiron800,1,new,4,2024-01-22T13:38:00+01:00,precision,True,0.0,0.0,0,0.0,1,0,0,0,1,0,0,0,0,Qwen filled in the form,True,2.259611522157987
+Chiron800,1,new,5,2024-01-23T07:55:00+01:00,break,True,1.5152666666666663,0.0,0,0.0,1,0,0,0,1,0,0,0,0,Qwen filled in the form,True,2.259611522157987
+Chiron800,1,new,6,2024-01-23T09:19:00+01:00,material,False,2.1236166666666665,0.0,0,0.0,1,0,0,0,0,0,0,0,0,no answer in time,True,2.259611522157987
+Chiron800,1,new,7,2024-01-23T11:22:00+01:00,forgotten,True,0.34940000000000004,0.21525,0,0.0,1,0,0,0,1,0,0,0,0,Qwen filled in the form,True,2.259611522157987
+Chiron800,1,new,8,2024-01-23T12:35:00+01:00,break,True,1.2436666666666667,1.1624,0,0.0,1,0,0,0,1,0,0,0,0,Qwen filled in the form,True,2.259611522157987
+Chiron800,1,new,9,2024-01-23T13:50:00+01:00,setup,True,0.0,0.0,0,0.0,1,0,0,0,0,0,0,0,0,no answer in time,True,2.259611522157987
+Chiron800,1,new,10,2024-01-24T08:24:00+01:00,forgotten,True,0.6194333333333333,0.5369166666666666,0,0.0,1,0,0,0,1,0,0,0,0,Qwen filled in the form,True,2.259611522157987
+Chiron800,1,new,11,2024-01-24T09:05:00+01:00,material,True,0.7844666666666665,0.5794166666666667,0,0.0,1,0,0,0,1,0,0,0,0,Qwen filled in the form,True,2.259611522157987
+Chiron800,1,new,12,2024-01-24T09:52:00+01:00,break,True,0.5345,0.36996666666666667,0,0.0,1,0,0,0,1,0,0,0,0,Qwen filled in the form,True,2.259611522157987
+Chiron800,1,new,13,2024-01-24T12:16:00+01:00,setup,True,0.0,0.0,0,0.0,1,0,0,0,0,0,0,0,0,plain no,True,2.259611522157987
+Chiron800,1,new,14,2024-01-25T06:46:00+01:00,until,True,0.0,0.0,0,0.0,1,0,0,0,1,1,1,0,0,Qwen filled in the form,True,2.259611522157987
+Chiron800,1,new,15,2024-01-25T08:25:00+01:00,until,True,0.0,0.0,0,0.0,0,0,0,0,0,0,0,0,0,a rule decided,True,2.259611522157987
+Chiron800,1,new,16,2024-01-25T09:21:00+01:00,until,False,0.0,0.0,0,0.0,0,0,0,0,0,0,0,0,0,a rule decided,True,2.259611522157987
+Chiron800,1,new,17,2024-01-25T13:57:00+01:00,until,True,0.41114999999999996,0.24936666666666663,0,0.0,1,0,0,0,1,0,0,0,0,Qwen filled in the form,True,2.259611522157987
+Chiron800,1,new,18,2024-02-05T08:39:00+01:00,break,True,0.9185166666666665,0.7537666666666667,0,0.0,1,0,0,0,1,0,0,0,0,Qwen filled in the form,True,2.259611522157987
+Chiron800,1,new,19,2024-02-05T09:28:00+01:00,break,True,0.43689999999999996,0.0,0,0.0,1,0,0,0,1,0,0,0,0,Qwen filled in the form,True,2.259611522157987
+Chiron800,1,new,20,2024-02-05T09:54:00+01:00,break,True,0.24056666666666665,0.0,0,0.0,1,0,0,0,1,0,0,0,0,Qwen filled in the form,True,2.259611522157987
+Chiron800,1,new,21,2024-02-05T11:29:00+01:00,material,True,0.0496,0.0,0,0.0,1,0,0,0,0,0,0,0,0,no answer in time,True,2.259611522157987
+Chiron800,1,new,22,2024-02-05T12:39:00+01:00,setup,False,0.0,0.0,0,0.0,1,0,0,0,0,0,0,0,0,no answer in time,True,2.259611522157987
+Chiron800,1,new,23,2024-02-05T13:51:00+01:00,setup,False,0.0,0.0,0,0.0,1,0,0,0,0,0,0,0,0,no answer in time,True,2.259611522157987
+Chiron800,1,new,24,2024-02-12T06:52:00+01:00,forgotten,True,0.24358333333333335,0.1895666666666667,0,0.0,1,0,0,0,1,0,0,0,0,Qwen filled in the form,True,2.259611522157987
+Chiron800,1,new,25,2024-02-12T07:28:00+01:00,break,True,0.053799999999999994,0.0,0,0.0,1,0,0,0,0,0,0,0,0,no answer in time,True,2.259611522157987
+Chiron800,1,new,26,2024-02-12T07:47:00+01:00,setup,True,0.0,0.0,0,0.0,1,0,0,0,0,0,0,0,0,no answer in time,True,2.259611522157987
+Chiron800,1,new,27,2024-02-12T09:45:00+01:00,material,True,0.7818666666666665,0.7406999999999999,0,0.0,1,0,0,0,1,0,0,0,0,Qwen filled in the form,True,2.259611522157987
+Chiron800,1,new,28,2024-02-12T12:02:00+01:00,break,True,0.6602166666666667,0.0,0,0.0,1,0,0,0,1,0,0,0,0,Qwen filled in the form,True,2.259611522157987
+Chiron800,1,new,29,2024-02-12T12:35:00+01:00,material,True,1.232933333333333,1.1257666666666666,0,0.0,1,0,0,0,1,0,0,0,0,Qwen filled in the form,True,2.259611522157987
+Chiron800,1,new,30,2024-02-12T14:39:00+01:00,material,True,0.18625,0.07978333333333333,0,0.0,1,0,0,0,1,0,0,0,0,Qwen filled in the form,True,2.259611522157987
+Chiron800,1,new,31,2024-02-13T06:50:00+01:00,material,True,0.40396666666666664,0.2692333333333333,0,0.0,1,0,0,0,1,0,0,0,0,Qwen filled in the form,True,2.259611522157987
+Chiron800,1,new,32,2024-02-13T08:36:00+01:00,forgotten,True,0.2122666666666667,0.15920000000000004,0,0.0,1,0,0,0,1,0,0,0,0,Qwen filled in the form,True,2.259611522157987
+Chiron800,1,new,33,2024-02-13T09:18:00+01:00,setup,True,0.0,0.0,0,0.0,1,0,0,0,0,0,0,0,0,plain no,True,2.259611522157987
+Chiron800,1,new,34,2024-02-13T09:54:00+01:00,material,True,0.18623333333333333,0.13301666666666667,0,0.0,1,0,0,0,1,0,0,0,0,Qwen filled in the form,True,2.259611522157987
+Chiron800,1,new,35,2024-02-13T12:32:00+01:00,setup,True,0.0,0.0,0,0.0,1,0,0,0,0,0,0,0,0,plain no,True,2.259611522157987
+Chiron800,1,new,36,2024-02-13T14:36:00+01:00,setup,True,0.0,0.0,0,0.0,1,0,0,0,0,0,0,0,0,plain no,True,2.259611522157987
+Chiron800,1,new,37,2024-02-16T07:17:00+01:00,until,True,0.0,0.0,0,0.0,1,0,0,0,1,1,1,0,0,Qwen filled in the form,True,2.259611522157987
+Chiron800,1,new,38,2024-02-16T11:24:00+01:00,setup,True,0.0,0.0,0,0.0,1,0,0,0,0,0,0,0,0,plain no,True,2.259611522157987
+Chiron800,1,new,39,2024-02-19T06:48:00+01:00,precision,True,0.0,0.0,0,0.0,1,0,0,0,0,0,0,0,0,plain no,True,2.259611522157987
+Chiron800,1,new,40,2024-02-19T07:44:00+01:00,precision,True,0.0,0.0,0,0.0,1,0,0,0,0,0,0,0,0,plain no,True,2.259611522157987
+Chiron800,1,new,41,2024-02-19T08:43:00+01:00,precision,True,0.0,0.0,0,0.0,1,0,0,0,1,0,0,0,0,Qwen filled in the form,True,2.259611522157987
+Chiron800,1,new,42,2024-02-19T09:49:00+01:00,precision,True,0.0,0.0,0,0.0,1,0,0,0,0,0,0,0,0,plain no,True,2.259611522157987
+Chiron800,1,new,43,2024-02-19T10:51:00+01:00,precision,True,0.0,0.0,0,0.0,1,0,0,0,0,0,0,0,0,no answer in time,True,2.259611522157987
+Chiron800,1,new,44,2024-02-19T11:10:00+01:00,precision,True,0.0,0.0,0,0.0,1,0,0,0,0,0,0,0,0,no answer in time,True,2.259611522157987
+Chiron800,1,new,45,2024-02-19T12:00:00+01:00,precision,True,0.0,0.0,0,0.0,1,0,0,0,1,0,0,0,0,Qwen filled in the form,True,2.259611522157987
+Chiron800,1,new,46,2024-02-19T12:26:00+01:00,precision,False,0.0,0.0,0,0.0,1,0,0,0,0,0,0,0,0,no answer in time,True,2.259611522157987
+Chiron800,1,new,47,2024-02-19T14:59:00+01:00,precision,True,0.0,0.0,0,0.0,1,0,0,0,0,0,0,0,0,no answer in time,True,2.259611522157987

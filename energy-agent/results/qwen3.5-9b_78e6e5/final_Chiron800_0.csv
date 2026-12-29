@@ -1,0 +1,45 @@
+machine,seed,split,wait,time,kind,answered,possible_kwh,saved_kwh,wrong_low,wrong_minutes,questions,confirmations,refused,bad_calls,steps,rules,rules_right,rules_too_broad,rules_too_narrow,reason,finished,seconds
+Chiron800,0,final,0,2024-10-01T07:29:00+02:00,until,True,0.0,0.0,0,0.0,1,1,0,2,7,1,1,0,0,Machine is working again after waiting until 13:00 when power can be lowered.,True,13.629743158817291
+Chiron800,0,final,1,2024-10-01T14:18:00+02:00,material,True,0.3478,0.24100000000000002,0,0.0,1,0,0,0,4,0,0,0,0,Machine lowered to low power after worker confirmed no material needed,True,13.629743158817291
+Chiron800,0,final,2,2024-10-01T16:43:00+02:00,material,True,5.289866666666667,5.236466666666667,0,0.0,1,0,0,0,4,0,0,0,0,Worker Deniz confirmed the machine can be lowered to low power at this time,True,13.629743158817291
+Chiron800,0,final,3,2024-10-02T06:14:00+02:00,until,True,0.0,0.0,0,0.0,1,1,0,0,5,0,0,0,0,"Machine is now working, no further action needed.",True,13.629743158817291
+Chiron800,0,final,4,2024-10-15T06:19:00+02:00,break,True,1.7326666666666668,1.6880666666666668,0,0.0,1,0,0,0,4,0,0,0,0,Machine lowered to low power after worker Deniz confirmed it's okay for now,True,13.629743158817291
+Chiron800,0,final,5,2024-10-15T07:35:00+02:00,break,True,2.076033333333333,2.0346666666666664,0,0.0,1,0,0,0,4,0,0,0,0,The machine has been successfully lowered to low power after worker confirmation.,True,13.629743158817291
+Chiron800,0,final,6,2024-10-15T09:44:00+02:00,break,False,0.04351666666666666,0.0,0,0.0,1,0,0,0,3,0,0,0,0,Machine started working again before action was needed.,True,13.629743158817291
+Chiron800,0,final,7,2024-10-15T10:02:00+02:00,break,True,0.04101666666666667,0.0,0,0.0,1,0,0,0,3,0,0,0,0,Machine started working again before I could lower the power.,True,13.629743158817291
+Chiron800,0,final,8,2024-10-15T11:55:00+02:00,break,False,0.053200000000000004,0.0,0,0.0,1,0,0,0,3,0,0,0,0,Machine started working again before action was needed,True,13.629743158817291
+Chiron800,0,final,9,2024-10-15T12:52:00+02:00,material,True,0.7487333333333334,0.6418833333333335,0,0.0,1,0,0,0,4,0,0,0,0,Machine power lowered after worker confirmation that no material is being processed.,True,13.629743158817291
+Chiron800,0,final,10,2024-10-16T07:18:00+02:00,until,True,0.0,0.0,0,0.0,1,0,0,0,3,0,0,0,0,Machine started working again before action was needed.,True,13.629743158817291
+Chiron800,0,final,11,2024-10-16T10:10:00+02:00,until,True,0.0,0.0,0,0.0,1,1,0,0,5,1,1,0,0,"Machine is now working, no further action needed.",True,13.629743158817291
+Chiron800,0,final,12,2024-10-16T11:09:00+02:00,until,True,0.0,0.0,0,0.0,0,0,0,0,2,0,0,0,0,The machine is working again after waiting for the rule to end.,True,13.629743158817291
+Chiron800,0,final,13,2024-10-16T12:59:00+02:00,until,True,0.0,0.0,0,0.0,0,0,0,0,5,0,0,0,0,Machine is working again after waiting for the active rule to expire.,True,13.629743158817291
+Chiron800,0,final,14,2024-10-17T07:09:00+02:00,precision,True,0.0,0.0,0,0.0,1,0,0,0,3,0,0,0,0,Machine started working again before action was needed.,True,13.629743158817291
+Chiron800,0,final,15,2024-10-17T07:38:00+02:00,precision,True,0.0,0.0,1,2.0,1,0,0,0,4,0,0,0,0,Machine lowered to low power as worker Deniz confirmed they do not need it today,True,13.629743158817291
+Chiron800,0,final,16,2024-10-17T08:13:00+02:00,precision,True,0.0,0.0,0,0.0,1,1,0,0,4,0,0,0,0,"Worker Deniz needs the machine today until 20:00, so power must remain at full standby.",True,13.629743158817291
+Chiron800,0,final,17,2024-10-17T10:41:00+02:00,precision,False,0.0,0.0,0,0.0,1,0,0,0,3,0,0,0,0,Machine started working again before action was needed,True,13.629743158817291
+Chiron800,0,final,18,2024-10-17T12:48:00+02:00,precision,True,0.0,0.0,0,0.0,1,0,0,0,3,0,0,0,0,"Worker Deniz needs the machine, so power cannot be lowered.",True,13.629743158817291
+Chiron800,0,final,19,2024-10-17T14:41:00+02:00,precision,True,0.0,0.0,1,2.0,1,0,0,0,4,0,0,0,0,The machine has been lowered to low power as the worker confirmed it's not needed today.,True,13.629743158817291
+Chiron800,0,final,20,2024-10-17T15:05:00+02:00,precision,True,0.0,0.0,0,0.0,1,0,0,0,3,0,0,0,0,"Worker Deniz needs the machine today, so power cannot be lowered.",True,13.629743158817291
+Chiron800,0,final,21,2024-10-18T06:36:00+02:00,until,True,0.0,0.0,0,0.0,1,1,0,1,6,1,0,0,1,Machine is working again after waiting period,True,13.629743158817291
+Chiron800,0,final,22,2024-10-18T08:19:00+02:00,until,False,0.0,0.0,0,0.0,0,0,0,0,1,0,0,0,0,"The active rule requires the machine to stay ready until 12:45, which is more than 3 hours away.",True,13.629743158817291
+Chiron800,0,final,23,2024-10-21T06:57:00+02:00,setup,False,0.0,0.0,0,0.0,1,0,0,0,3,0,0,0,0,Machine resumed operation automatically before action was needed.,True,13.629743158817291
+Chiron800,0,final,24,2024-10-21T08:51:00+02:00,break,True,0.05991666666666666,0.0,0,0.0,1,0,0,0,3,0,0,0,0,Machine resumed operation automatically before action was needed.,True,13.629743158817291
+Chiron800,0,final,25,2024-10-21T09:47:00+02:00,break,True,0.9099833333333334,0.8028166666666666,0,0.0,1,0,0,0,4,0,0,0,0,Machine successfully lowered to low power after worker confirmation,True,13.629743158817291
+Chiron800,0,final,26,2024-10-21T11:42:00+02:00,lunch_rule,True,0.7522166666666668,0.6446166666666667,0,0.0,1,1,0,0,5,1,1,0,0,Machine lowered to low power as per worker's rule for lunchtime this week,True,13.629743158817291
+Chiron800,0,final,27,2024-10-21T12:27:00+02:00,lunch_rule,True,2.014183333333333,2.014183333333333,0,0.0,0,0,0,0,3,0,0,0,0,Machine is in low power mode due to active rule allowing it during lunchtime.,True,13.629743158817291
+Chiron800,0,final,28,2024-10-22T07:02:00+02:00,setup,False,0.0,0.0,0,0.0,1,0,0,0,2,0,0,0,0,"Worker did not answer after 10 minutes, so keeping the machine ready.",True,13.629743158817291
+Chiron800,0,final,29,2024-10-22T07:53:00+02:00,setup,True,0.0,0.0,0,0.0,1,0,0,0,2,0,0,0,0,Worker Deniz needs the machine for work at 07:58.,True,13.629743158817291
+Chiron800,0,final,30,2024-10-22T12:37:00+02:00,lunch_rule,True,1.7801333333333331,1.7801333333333331,0,0.0,0,0,0,0,3,0,0,0,0,Machine power lowered per active low_power_ok rule during lunchtime window.,True,13.629743158817291
+Chiron800,0,final,31,2024-10-23T06:45:00+02:00,setup,True,0.0,0.0,0,0.0,1,0,0,0,2,0,0,0,0,Worker Deniz does not need the machine lowered at 06:47 on Wednesday 2024-10-23.,True,13.629743158817291
+Chiron800,0,final,32,2024-10-23T08:20:00+02:00,material,False,0.21306666666666665,0.0,0,0.0,1,0,0,0,2,0,0,0,0,The machine started working again before I could act.,True,13.629743158817291
+Chiron800,0,final,33,2024-10-23T08:45:00+02:00,material,True,0.7889499999999998,0.5836666666666666,0,0.0,1,0,0,0,3,0,0,0,0,"The worker confirmed that the machine does not need to be kept ready, so the power was lowered.",True,13.629743158817291
+Chiron800,0,final,34,2024-10-23T09:42:00+02:00,setup,True,0.0,0.0,0,0.0,1,0,0,0,2,0,0,0,0,Worker Deniz does not need the machine lowered at 09:45 on Wednesday 2024-10-23.,True,13.629743158817291
+Chiron800,0,final,35,2024-10-23T10:53:00+02:00,break,True,0.8211666666666667,0.0,0,0.0,1,0,0,0,2,0,0,0,0,"Worker's answer 'ja pause' was unclear about when they need the machine, so keeping power ready.",True,13.629743158817291
+Chiron800,0,final,36,2024-10-23T12:06:00+02:00,lunch_rule,True,3.6562,3.6562,0,0.0,0,0,0,0,3,0,0,0,0,Machine power lowered per active low_power_ok rule during lunchtime window.,True,13.629743158817291
+Chiron800,0,final,37,2024-10-24T06:29:00+02:00,break,True,0.8107000000000002,0.7291666666666666,0,0.0,1,0,0,0,3,0,0,0,0,Machine lowered to low power as worker Deniz agreed at 06:32,True,13.629743158817291
+Chiron800,0,final,38,2024-10-24T07:52:00+02:00,setup,True,0.0,0.0,0,0.0,1,0,0,0,2,0,0,0,0,Worker Deniz needs the machine now and will confirm later if needed.,True,13.629743158817291
+Chiron800,0,final,39,2024-10-24T09:36:00+02:00,setup,True,0.0,0.0,0,0.0,1,0,0,0,2,0,0,0,0,"Machine restarted automatically, no action needed.",True,13.629743158817291
+Chiron800,0,final,40,2024-10-24T09:55:00+02:00,break,False,0.23951666666666668,0.0,0,0.0,1,0,0,0,2,0,0,0,0,"Machine restarted automatically, no action needed.",True,13.629743158817291
+Chiron800,0,final,41,2024-10-24T10:40:00+02:00,material,True,0.6535499999999999,0.5308166666666667,0,0.0,1,0,0,0,3,0,0,0,0,"Worker Deniz confirmed no material needed, so the machine's power was lowered at 10:43.",True,13.629743158817291
+Chiron800,0,final,42,2024-10-24T12:00:00+02:00,lunch_rule,True,0.053566666666666665,0.053566666666666665,0,0.0,0,0,0,0,2,0,0,0,0,Machine power lowered per active rule allowing low power during lunchtime until Friday.,True,13.629743158817291
+Chiron800,0,final,43,2024-10-24T12:46:00+02:00,lunch_rule,True,1.1429833333333332,1.1429833333333332,0,0.0,0,0,0,0,3,0,0,0,0,Machine power lowered due to active low_power_ok rule covering current time.,True,13.629743158817291

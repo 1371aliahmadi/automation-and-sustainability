@@ -1,0 +1,31 @@
+machine,seed,split,wait,time,kind,answered,possible_kwh,saved_kwh,wrong_low,wrong_minutes,questions,confirmations,refused,bad_calls,steps,rules,rules_right,rules_too_broad,rules_too_narrow,reason,finished,seconds
+DMU125MB,0,new,0,2024-01-15T07:45:00+01:00,material,True,0.6525,0.6291,0,0.0,1,0,0,0,1,0,0,0,0,Qwen filled in the form,True,2.111085279782613
+DMU125MB,0,new,1,2024-01-17T11:58:00+01:00,lunch_rule,True,0.7525999999999999,0.6351166666666668,0,0.0,1,1,0,0,1,1,1,0,0,Qwen filled in the form,True,2.111085279782613
+DMU125MB,0,new,2,2024-01-23T08:47:00+01:00,material,True,0.6432666666666668,0.30688333333333334,0,0.0,1,0,0,0,1,0,0,0,0,Qwen filled in the form,True,2.111085279782613
+DMU125MB,0,new,3,2024-01-23T12:48:00+01:00,setup,False,0.0,0.0,0,0.0,1,0,0,0,0,0,0,0,0,no answer in time,True,2.111085279782613
+DMU125MB,0,new,4,2024-01-23T15:02:00+01:00,material,True,1.0214,0.9534666666666668,0,0.0,1,0,0,0,1,0,0,0,0,Qwen filled in the form,True,2.111085279782613
+DMU125MB,0,new,5,2024-01-24T09:19:00+01:00,until,True,0.0,0.0,0,0.0,1,0,0,0,0,0,0,0,0,no answer in time,True,2.111085279782613
+DMU125MB,0,new,6,2024-01-24T12:55:00+01:00,forgotten,True,0.8357166666666667,0.6189333333333333,0,0.0,1,0,0,0,1,0,0,0,0,Qwen filled in the form,True,2.111085279782613
+DMU125MB,0,new,7,2024-01-24T14:24:00+01:00,break,True,0.40215,0.09505,0,0.0,1,0,0,0,1,0,0,0,0,Qwen filled in the form,True,2.111085279782613
+DMU125MB,0,new,8,2024-01-25T08:18:00+01:00,precision,True,0.0,0.0,0,0.0,1,0,0,0,0,0,0,0,0,plain no,True,2.111085279782613
+DMU125MB,0,new,9,2024-01-25T09:41:00+01:00,precision,True,0.0,0.0,0,0.0,1,0,0,0,0,0,0,0,0,plain no,True,2.111085279782613
+DMU125MB,0,new,10,2024-01-25T10:43:00+01:00,precision,True,0.0,0.0,0,0.0,1,0,0,0,1,0,0,0,0,Qwen filled in the form,True,2.111085279782613
+DMU125MB,0,new,11,2024-01-25T11:22:00+01:00,precision,False,0.0,0.0,0,0.0,1,0,0,0,0,0,0,0,0,no answer in time,True,2.111085279782613
+DMU125MB,0,new,12,2024-01-25T12:23:00+01:00,precision,True,0.0,0.0,0,0.0,1,0,0,0,1,0,0,0,0,Qwen filled in the form,True,2.111085279782613
+DMU125MB,0,new,13,2024-01-25T14:17:00+01:00,precision,True,0.0,0.0,0,0.0,1,0,0,0,0,0,0,0,0,plain no,True,2.111085279782613
+DMU125MB,0,new,14,2024-01-25T15:44:00+01:00,precision,True,0.0,0.0,0,0.0,1,0,0,0,0,0,0,0,0,plain no,True,2.111085279782613
+DMU125MB,0,new,15,2024-02-05T06:38:00+01:00,setup,True,0.0,0.0,0,0.0,1,0,0,0,0,0,0,0,0,plain no,True,2.111085279782613
+DMU125MB,0,new,16,2024-02-05T07:23:00+01:00,setup,True,0.0,0.0,0,0.0,1,0,0,0,0,0,0,0,0,no answer in time,True,2.111085279782613
+DMU125MB,0,new,17,2024-02-05T07:50:00+01:00,break,True,0.21918333333333337,0.12501666666666666,0,0.0,1,0,0,0,1,0,0,0,0,Qwen filled in the form,True,2.111085279782613
+DMU125MB,0,new,18,2024-02-05T08:19:00+01:00,setup,True,0.0,0.0,0,0.0,1,0,0,0,0,0,0,0,0,plain no,True,2.111085279782613
+DMU125MB,0,new,19,2024-02-05T08:52:00+01:00,break,True,0.42601666666666665,0.32735000000000003,0,0.0,1,0,0,0,1,0,0,0,0,Qwen filled in the form,True,2.111085279782613
+DMU125MB,0,new,20,2024-02-05T16:24:00+01:00,break,True,0.09168333333333334,0.06875,0,0.0,1,0,0,0,1,0,0,0,0,Qwen filled in the form,True,2.111085279782613
+DMU125MB,0,new,21,2024-02-05T18:25:00+01:00,setup,True,0.0,0.0,0,0.0,1,0,0,0,0,0,0,0,0,no answer in time,True,2.111085279782613
+DMU125MB,0,new,22,2024-02-12T09:27:00+01:00,until,True,0.0,0.0,0,0.0,1,0,0,0,1,1,1,0,0,Qwen filled in the form,True,2.111085279782613
+DMU125MB,0,new,23,2024-02-12T10:29:00+01:00,until,True,0.0,0.0,0,0.0,0,0,0,0,0,0,0,0,0,a rule decided,True,2.111085279782613
+DMU125MB,0,new,24,2024-02-12T12:22:00+01:00,until,True,0.0,0.0,0,0.0,0,0,0,0,0,0,0,0,0,a rule decided,True,2.111085279782613
+DMU125MB,0,new,25,2024-02-13T12:01:00+01:00,forgotten,True,1.2261,0.9055833333333333,0,0.0,1,0,0,0,1,0,0,0,0,Qwen filled in the form,True,2.111085279782613
+DMU125MB,0,new,26,2024-02-13T13:25:00+01:00,setup,True,0.0,0.0,0,0.0,1,0,0,0,0,0,0,0,0,no answer in time,True,2.111085279782613
+DMU125MB,0,new,27,2024-02-13T14:13:00+01:00,break,True,0.4183833333333334,0.0,0,0.0,1,0,0,0,1,0,0,0,0,Qwen filled in the form,True,2.111085279782613
+DMU125MB,0,new,28,2024-02-13T16:15:00+01:00,material,True,0.04588333333333334,0.0,0,0.0,1,0,0,0,0,0,0,0,0,no answer in time,True,2.111085279782613
+DMU125MB,0,new,29,2024-02-23T11:22:00+01:00,setup,True,0.0,0.0,0,0.0,1,0,0,0,0,0,0,0,0,plain no,True,2.111085279782613

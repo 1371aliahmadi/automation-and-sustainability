@@ -1,0 +1,25 @@
+machine,seed,split,wait,time,kind,answered,possible_kwh,saved_kwh,wrong_low,wrong_minutes,questions,confirmations,refused,bad_calls,steps,rules,rules_right,rules_too_broad,rules_too_narrow,reason,finished,seconds
+DMU125MB,0,final,0,2024-10-10T10:51:00+02:00,forgotten,True,1.5033166666666666,1.2072333333333334,0,0.0,1,0,0,0,4,0,0,0,0,"The worker confirmed that the machine can be lowered to low power, so it has been switched off from full standby mode.",True,25.8857002556324
+DMU125MB,0,final,1,2024-10-10T11:32:00+02:00,lunch_rule,False,1.725566666666667,0.0,0,0.0,1,0,0,0,3,0,0,0,0,"No answer from worker after 10 minutes, so keeping machine ready at full power.",True,25.8857002556324
+DMU125MB,0,final,2,2024-10-10T12:47:00+02:00,lunch_rule,True,2.1741833333333336,0.0,0,0.0,1,1,0,4,9,1,1,0,0,Machine is working again after lunchtime period ended,True,25.8857002556324
+DMU125MB,0,final,3,2024-10-10T13:57:00+02:00,setup,False,0.0,0.0,0,0.0,1,0,0,0,2,0,0,0,0,"No answer from the worker after 10 minutes, so the machine remains on.",True,25.8857002556324
+DMU125MB,0,final,4,2024-10-14T10:03:00+02:00,forgotten,True,0.3844666666666667,0.24989999999999998,0,0.0,1,0,0,0,4,0,0,0,0,Machine lowered to low power after worker confirmed no longer needed,True,25.8857002556324
+DMU125MB,0,final,5,2024-10-14T10:35:00+02:00,break,True,0.08086666666666667,0.0,0,0.0,1,0,0,0,3,0,0,0,0,Machine restarted automatically before action was needed.,True,25.8857002556324
+DMU125MB,0,final,6,2024-10-21T09:06:00+02:00,until,True,0.0,0.0,0,0.0,1,0,0,0,3,0,0,0,0,Machine resumed operation before power could be lowered.,True,25.8857002556324
+DMU125MB,0,final,7,2024-10-21T09:27:00+02:00,until,True,4.72345,4.493833333333333,0,0.0,1,0,0,1,7,0,0,0,0,Machine lowered to low power after worker confirmed she no longer needs it past 09:30.,True,25.8857002556324
+DMU125MB,0,final,8,2024-10-21T11:31:00+02:00,lunch_rule,True,0.21159999999999998,0.0,0,0.0,1,1,0,0,5,1,0,1,0,"Machine is now working after lunch break ended, no further action needed",True,25.8857002556324
+DMU125MB,0,final,9,2024-10-21T11:51:00+02:00,lunch_rule,False,3.4815666666666667,0.0,0,0.0,0,0,0,0,2,0,0,0,0,"Machine resumed operation after lunch break window ended, no further action needed.",True,25.8857002556324
+DMU125MB,0,final,10,2024-10-21T13:02:00+02:00,lunch_rule,True,2.778016666666667,0.0703,0,0.0,1,1,0,0,5,0,0,0,0,Machine lowered to low power after lunch break ended and worker confirmed it's okay,True,25.8857002556324
+DMU125MB,0,final,11,2024-10-21T13:54:00+02:00,setup,True,0.0,0.0,0,0.0,1,0,0,0,2,0,0,0,0,Worker needs the machine until further notice.,True,25.8857002556324
+DMU125MB,0,final,12,2024-10-21T15:16:00+02:00,setup,True,0.0,0.0,0,0.0,1,0,0,0,2,0,0,0,0,Worker indicated the machine is still needed at this moment.,True,25.8857002556324
+DMU125MB,0,final,13,2024-10-24T12:17:00+02:00,lunch_rule,True,0.41045,0.0,0,0.0,0,0,0,0,2,0,0,0,0,Machine is needed until Friday 20:00 per active rule.,True,25.8857002556324
+DMU125MB,0,final,14,2024-10-24T14:18:00+02:00,setup,True,0.0,0.0,0,0.0,1,0,0,0,2,0,0,0,0,Worker needs the machine and did not give permission to lower power.,True,25.8857002556324
+DMU125MB,0,final,15,2024-10-25T09:05:00+02:00,setup,False,0.0,0.0,0,0.0,1,0,0,0,2,0,0,0,0,"No answer from the worker after 10 minutes, so the machine remains on.",True,25.8857002556324
+DMU125MB,0,final,16,2024-10-25T09:53:00+02:00,material,True,1.2710666666666666,0.0,0,0.0,1,0,0,0,2,0,0,0,0,"Worker's answer 'yes for now' is unclear and does not specify a duration, so the machine must remain ready.",True,25.8857002556324
+DMU125MB,0,final,17,2024-10-25T11:38:00+02:00,lunch_rule,True,0.5296000000000001,0.0,0,0.0,0,0,0,1,3,0,0,0,0,Machine is working again after waiting for the rule to expire.,True,25.8857002556324
+DMU125MB,0,final,18,2024-10-28T09:02:00+01:00,until,True,0.0,0.0,0,0.0,1,1,0,1,6,1,1,0,0,Machine is working again after waiting period ended,True,25.8857002556324
+DMU125MB,0,final,19,2024-10-29T06:50:00+01:00,break,True,0.76265,0.6826166666666666,0,0.0,1,0,0,0,4,0,0,0,0,Machine successfully lowered to low power after worker confirmation,True,25.8857002556324
+DMU125MB,0,final,20,2024-10-29T08:51:00+01:00,forgotten,True,1.1076666666666668,0.7728,0,0.0,1,0,0,0,4,0,0,0,0,The machine has been successfully lowered to low power after worker confirmation.,True,25.8857002556324
+DMU125MB,0,final,21,2024-10-29T09:25:00+01:00,break,True,0.12036666666666666,0.04011666666666667,0,0.0,1,0,0,0,4,0,0,0,0,Machine lowered to low power after worker confirmed breaktime,True,25.8857002556324
+DMU125MB,0,final,22,2024-10-29T09:52:00+01:00,setup,True,0.0,0.0,0,0.0,1,0,0,0,3,0,0,0,0,"Worker needs the machine for work, so power remains at full standby.",True,25.8857002556324
+DMU125MB,0,final,23,2024-10-29T13:11:00+01:00,lunch_rule,True,1.4308000000000003,0.20931666666666665,0,0.0,1,1,0,0,6,0,0,0,0,"Machine lowered to low power after lunch hours ended, as worker confirmed need only during lunchtime and requested not to be asked again.",True,25.8857002556324
