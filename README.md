@@ -57,6 +57,10 @@ the switching. No real factory was controlled.
 
 Built with Python, Ollama, Qwen, LangGraph, MCP and scikit-learn, with the help of an AI assistant (Claude).
 
+## License
+
+Code: MIT. The two datasets below are not mine and keep their own license.
+
 ## Data
 
 - Machine power: KIT Karlsruhe, https://doi.org/10.35097/bjdg3m3rg5jv3skk, CC BY 4.0
